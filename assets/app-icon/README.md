@@ -1,5 +1,10 @@
 # PdfCraft app icon
 
+The stable PNG, ICO and ICNS files in this fork use an AI-generated PDF Studio icon.
+The original vectors and nightly icons described below have not been replaced.
+`packaging/icons.sh` still regenerates the original icons from the PdfCraft vectors and
+will overwrite the customized stable icons.
+
 <img src="pdfcraft-small.svg" alt="PdfCraft app icon: an engraved lion's head on red" width="128">
 
 **Creature:** a lion, in a frontal head-and-shoulders portrait, mane running off the bottom of the tile.
